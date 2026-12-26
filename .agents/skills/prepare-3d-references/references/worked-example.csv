@@ -1,0 +1,5 @@
+view,file,yaw,axis_x,top_y,base_y
+Front,plate-front.png,0,118,29,282
+Right,plate-right.png,90,106,35,277
+Back,plate-back.png,180,129,22,286
+Rear oblique,plate-oblique.png,135,112,40,273
