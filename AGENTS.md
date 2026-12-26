@@ -6,6 +6,8 @@ Work within the requested scope. Confirm the task’s sources, version, approval
 
 For substantial work, report what ran, what you observed, what remains untested and the next decision. Identify the version and associated evidence. For editable Blender and engine scenes, assign one owner per instance.
 
+Use [specialists on demand](docs/agent-roles.md) when independent work or review warrants delegation.
+
 Some workflows need inputs from the reader’s own project, such as art direction, a scene, an approved portrait or source art. When a required source is unavailable, identify the gap and pause the affected step. Use the provided project revision when checking sources.
 
 Verify permission for third-party material and preserve applicable notices. Keep unpublished inputs, credentials and temporary exports out of Git.
