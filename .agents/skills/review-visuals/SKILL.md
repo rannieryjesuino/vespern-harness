@@ -11,6 +11,8 @@ For people, check whether the intended origin is recognizable without color and 
 
 Evaluate in-game presentation at the intended scale. Check left and right sides, support, occlusion and recognizability across views. For motion, watch complete cycles and transitions. A static sheet cannot test these.
 
+For game UI, apply the [UI review checklist](../design-game-ui/references/ui-review-checklist.md).
+
 Report observed evidence, the effect of each discrepancy and what remains untested. Apply the proof criteria agreed with the author and present the result for their decision.
 
 ## Actionable findings

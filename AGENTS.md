@@ -4,6 +4,8 @@ Use the shared instructions under `.agents/skills/` for the workflows listed bel
 
 Work within the requested scope. Confirm the task’s sources, version, approval stops and deliverables before changing anything. Use an independent copy for experiments. Obtain approval before spending money, uploading material, changing a design or moving past a stated approval stop.
 
+Before creating a branch or worktree, fetch `main` from `origin` and use `origin/main` as the base.
+
 For substantial work, report what ran, what you observed, what remains untested and the next decision. Identify the version and associated evidence. For editable Blender and engine scenes, assign one owner per instance.
 
 Use [specialists on demand](docs/agent-roles.md) when independent work or review warrants delegation.
@@ -20,6 +22,7 @@ Verify permission for third-party material and preserve applicable notices. Keep
 | Plan and review game audio | [game-audio](.agents/skills/game-audio/SKILL.md) |
 | Develop original game music | [game-composer](.agents/skills/game-composer/SKILL.md) |
 | Run a visual proof | [visual-experiment](.agents/skills/visual-experiment/SKILL.md) |
+| Design game screens, HUDs, menus and reusable UI components | [design-game-ui](.agents/skills/design-game-ui/SKILL.md) |
 | Review visual material | [review-visuals](.agents/skills/review-visuals/SKILL.md) |
 | Prepare views and cameras | [prepare-3d-references](.agents/skills/prepare-3d-references/SKILL.md) |
 | Sculpt editable character geometry | [model-3d-character](.agents/skills/model-3d-character/SKILL.md) |
