@@ -32,12 +32,14 @@ Run a one-shot `SceneTree` builder with `godot --headless --audio-driver Dummy -
 
 ## Capture
 
-If a run needs a window, use an isolated display or equivalent setup that keeps it out of the foreground and preserves the user’s focus. Skip the windowed run if you cannot guarantee both. Start from a fixed scene state and camera and drive input from the capture script.
+If a run needs a window, use an isolated display or equivalent setup that keeps it out of the foreground and preserves the user’s focus. Skip the windowed run if you cannot guarantee both.
 
-For a PNG sequence, replace `<output-dir>` with a fresh directory outside the repository and use your capture script’s resource path. Verify the resulting frame count and dimensions.
+Start from a fixed scene state and camera. Set a fixed seed if the scene uses randomness. Drive input from the capture script. For each image, await `RenderingServer.frame_post_draw`, then read `get_texture().get_image()` on the target viewport. Save the image with `Image.save_png()` in a fresh output directory outside the repository. Verify the resulting frame count and dimensions.
+
+Run your capture script with audio muted. Have the script quit when it has saved the requested images.
 
 ```text
-godot --audio-driver Dummy --path . --write-movie "<output-dir>/frame.png" --fixed-fps 30 --quit-after 90 --script res://tools/capture.gd
+godot --audio-driver Dummy --path . --fixed-fps 30 --script res://tools/capture.gd
 ```
 
 ## Attribution

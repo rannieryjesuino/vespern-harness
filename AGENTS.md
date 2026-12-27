@@ -8,6 +8,8 @@ Update the project's asset inventory in the same delivery whenever an in-scope a
 
 Before creating a branch or worktree, fetch `main` from `origin` and use `origin/main` as the base.
 
+Mute Godot runs started by agents and use `--headless` when no image is needed. For images, capture the viewport after the frame is drawn. Keep agent windows out of the foreground and preserve the user's focus. See the [Godot guide](.agents/skills/godot-gdscript/SKILL.md#capture).
+
 For substantial work, report what ran, what you observed, what remains untested and the next decision. Identify the version and associated evidence. For editable Blender and engine scenes, assign one owner per instance.
 
 Use [specialists on demand](docs/agent-roles.md) when independent work or review warrants delegation.

@@ -22,7 +22,7 @@ Block in the masses at low resolution first. Control width from the front, proje
 | Region | Working guide | What must be visible |
 | --- | --- | --- |
 | Face and ears | [Facial sculpting](references/head.md) | Do the expression and profile hold up without bangs or painted lines? |
-| Hair, beard and ornaments | [Locks and attachments](references/head.md#mechas-e-encaixes) | Which masses overlap and which spaces stay open? |
+| Hair, beard and ornaments | [Locks and attachments](references/head.md#locks-and-attachments) | Which masses overlap and which spaces stay open? |
 | Body, clothing, hands and equipment | [Body and contacts](references/body-contacts.md) | Do weight, support, layers and grip work in side views? |
 
 As you increase resolution, keep a version that still lets you move large volumes. If using voxel remeshing, work on a copy before fine detailing and check gaps between nearby surfaces. Increase subdivision only where the next change requires it. Separate geometry that changes silhouette, occlusion or contact from surface marks reserved for finishing.
