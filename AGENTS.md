@@ -4,6 +4,8 @@ Use the shared instructions under `.agents/skills/` for the workflows listed bel
 
 Work within the requested scope. Confirm the task’s sources, version, approval stops and deliverables before changing anything. Use an independent copy for experiments. Obtain approval before spending money, uploading material, changing a design or moving past a stated approval stop.
 
+Update the project's asset inventory in the same delivery whenever an in-scope asset is created, approved, replaced, integrated or removed. Record approval and actual integration separately. Record approval only after the project owner explicitly grants it.
+
 Before creating a branch or worktree, fetch `main` from `origin` and use `origin/main` as the base.
 
 For substantial work, report what ran, what you observed, what remains untested and the next decision. Identify the version and associated evidence. For editable Blender and engine scenes, assign one owner per instance.
