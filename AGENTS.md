@@ -18,6 +18,7 @@ Verify permission for third-party material and preserve applicable notices. Keep
 
 | Task | Skill |
 | --- | --- |
+| Write or change GDScript, generate scenes by script, or run, check or capture Godot | [godot-gdscript](.agents/skills/godot-gdscript/SKILL.md) |
 | Research precedents | [research-precedents](.agents/skills/research-precedents/SKILL.md) |
 | Choose portrait expressions for dialogue | [choose-dialogue-portraits](.agents/skills/choose-dialogue-portraits/SKILL.md) |
 | Animate with sprite sheets | [animate-sprites](.agents/skills/animate-sprites/SKILL.md) |
