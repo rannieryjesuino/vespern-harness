@@ -17,6 +17,8 @@ Use one full-body pose per cell. The author directs the action and evaluates the
 
 Before producing an attack or spell, the brief answers: (1) How is it telegraphed? (2) What happens on contact (pause, sound, camera)? (3) What does it leave on the subject, the light and the ground? (4) Is the moment small or big? Small moments mark only the subject; big ones (critical, strong ability, defeat) mark all three. Marks are visual only, fade out in about 30 s, and must never read as a danger zone.
 
+Every key pose of every animation defines the face of whoever acts and whoever receives the action: eyes, brows and mouth. The pose sheet shows these faces enlarged so the author can approve them with the poses. Characters without a human face react with the body instead.
+
 For a new action or changed pose, research the gesture, show only static key poses and stop for the author's explicit approval before producing the full sheet. For interchangeable equipment, obtain this decision before generating the full guide. Guide approval is still required before extraction.
 
 Use the project’s final frame dimensions and export standard. Keep the original at its native resolution. The preview may use a different scale. Check expression and overlaps at both ends of the motion.
