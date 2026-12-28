@@ -9,6 +9,8 @@ Bring the approved style reference, character identity, target renderer, tactica
 
 ## Mandatory approvals
 
+For spells, start with the [spell sequence workflow](../animate-sprites/references/spell-sequences.md) before planning poses.
+
 1. **Concept and guard.** Following [visual concept creation](../create-visual-concept/SKILL.md), present one full-body three-quarter image showing the intended initial guard, silhouette and equipment contacts. Get explicit approval of identity and guard before producing views.
 2. **Views and equipment.** In [reference preparation](../prepare-3d-references/SKILL.md#body-and-equipment), produce six empty-handed body views and isolated front and back views of each principal item. Keep the concept as the identity reference. Present all views, discrepancies and a proposed source per region. Get explicit approval of the set before building geometry.
 3. **Static model.** Build one part at a time with internal review. Show the complete assembly with finish, source comparison, reserved oblique angle and final viewing scale. Get explicit approval before animation or integration.
