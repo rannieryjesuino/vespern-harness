@@ -16,6 +16,8 @@ Use [specialists on demand](docs/agent-roles.md) when independent work or review
 
 Some workflows need inputs from the reader’s own project, such as art direction, a scene, an approved portrait or source art. When a required source is unavailable, identify the gap and pause the affected step. Use the provided project revision when checking sources.
 
+For Pathfinder 2e projects, always verify names, rules, and numbers at [Archives of Nethys](https://2e.aonprd.com), the sole authority for standard PF2e, before stating or implementing them, without relying on memory or other sites. Use the Remaster version, taking the name from its page when a legacy page also exists. Follow the game's house rules where they override standard PF2e and document each deviation.
+
 Verify permission for third-party material and preserve applicable notices. Keep unpublished inputs, credentials and temporary exports out of Git.
 
 | Task | Skill |
