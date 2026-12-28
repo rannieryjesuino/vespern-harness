@@ -20,7 +20,7 @@ Start with the project's sound direction and requested scene revision. Preserve 
 Use approved cast sheets and recordings for wordless dialogue, reactive barks and efforts. If a source is missing, recover it before recasting. Keep private continuation material outside Git.
 
 1. Read the preceding line and watch the gesture when available. Add the listener, trigger, subtext, restraint, timing and intended ending to the event sheet. Mark silence and interruptions explicitly.
-2. Choose a directed take, a character-specific edit or a shared background bank. Preserve the voice across languages. Direct the emotional change in English, keeping dialogue text out of the rendered vocal. Try an edit first when only timing is wrong. Use the approved source for a new performance when acting must change.
+2. Choose a directed take, a character-specific edit or a shared background bank. Preserve the voice across languages. Direct the emotional change in English, keeping dialogue text out of the rendered vocal. Try an edit first when only timing is wrong. Use the approved source for a new performance when acting must change. Observed in one case: forceful speech needed an already projected source take and a physical description of the effort. See [spell sound](../animate-sprites/references/spell-sequences.md#sound).
 3. Compare against the established voice and a contrasting intention. In a serious scene, test the restrained reading against silence in context. Reject unintended comedy even if the speaker is recognizable. Record the author's decision for this use only.
 
 ## Direct Voice Barks
