@@ -4,6 +4,7 @@ Reserve the full sequence for spells cast from slots and for focus spells. Keep 
 
 - Reuse each character's casting performance within a spell family (care, harm or weaken).
 - Give each spell one effect shared by all casters. Anchor it to the gesture and the targets.
+- Each character has an exclusive casting sound (instrument and voice) for each spell family. Store the spell sound in a separate audio file and share it across all casters like the visual effect.
 - Use a common sequence for the camera, title, sound cues, results and return to play.
 
 For area spells, frame the group under one large effect. Everyone reacts and shows their result together. Healing one target at a time repeats the wait for every recipient.
@@ -45,6 +46,8 @@ Choose timing, shapes and mood for each spell. A damaging spell can have a diffe
 | 4.00–4.50 | Ease back to tactical view and guard. The recording allows another 0.80 s for the sound to decay. |
 
 Draw one of four voice takes, excluding the previous two voices. Independently draw one of two ribbon sounds. All eight mixes share the healing cue. Body and strings run at 60 Hz, eyes and mouth at 30 Hz. The caster can smile while humming. With an open mouth, the smile waits until the voice ends at 3.73 s.
+
+The eight current mixes for this healing spell still combine both layers. They will be split into separate files later.
 
 **In combat.** Foreground obstacles fade to 18% opacity over 0.15 s. At six tiles the camera widens as needed. At four tiles the control frames at 0.70, 1.20, 2.10 and 2.95 s matched pixel for pixel.
 
