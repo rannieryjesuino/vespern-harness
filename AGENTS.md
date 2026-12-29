@@ -28,6 +28,7 @@ Verify permission for third-party material and preserve applicable notices. Keep
 | Animate with sprite sheets | [animate-sprites](.agents/skills/animate-sprites/SKILL.md) |
 | Plan and review game audio | [game-audio](.agents/skills/game-audio/SKILL.md) |
 | Develop original game music | [game-composer](.agents/skills/game-composer/SKILL.md) |
+| Make, localize, join or verify vertical character videos | [make-vertical-video](.agents/skills/make-vertical-video/SKILL.md) |
 | Run a visual proof | [visual-experiment](.agents/skills/visual-experiment/SKILL.md) |
 | Design game screens, HUDs, menus and reusable UI components | [design-game-ui](.agents/skills/design-game-ui/SKILL.md) |
 | Review visual material | [review-visuals](.agents/skills/review-visuals/SKILL.md) |
