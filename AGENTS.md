@@ -35,6 +35,7 @@ Verify permission for third-party material and preserve applicable notices. Keep
 | Prepare views and cameras | [prepare-3d-references](.agents/skills/prepare-3d-references/SKILL.md) |
 | Sculpt editable character geometry | [model-3d-character](.agents/skills/model-3d-character/SKILL.md) |
 | Review a 3D model or export | [review-3d-model](.agents/skills/review-3d-model/SKILL.md) |
+| Create or review a creature's combat sheet | [design-creature](.agents/skills/design-creature/SKILL.md) |
 | Consult canon and distinguish approved facts from hypotheses | [consult-canon](.agents/skills/consult-canon/SKILL.md) |
 | Define an original character, creature, equipment or environment | [create-visual-concept](.agents/skills/create-visual-concept/SKILL.md) |
 | Apply the project's direction across art forms | [game-art-direction](.agents/skills/game-art-direction/SKILL.md) |
