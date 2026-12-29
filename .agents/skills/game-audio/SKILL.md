@@ -7,7 +7,7 @@ description: Plan, produce or review game voices, sound effects, ambience and fi
 
 Use [game-composer](../game-composer/SKILL.md) to develop, generate or edit the score. Mix the approved music with voices, effects and ambience here.
 
-Start with the project's sound direction and requested scene revision. Preserve any silence required by the brief. A request for a plan ends with documents and open questions.
+Start with the project's sound direction and requested scene revision. Check which combat cues already play and preserve scripted silence. A request for a plan ends with documents and open questions.
 
 ## Scope one decision
 
@@ -20,8 +20,12 @@ Start with the project's sound direction and requested scene revision. Preserve 
 Use approved cast sheets and recordings for wordless dialogue, reactive barks and efforts. If a source is missing, recover it before recasting. Keep private continuation material outside Git.
 
 1. Read the preceding line and watch the gesture when available. Add the listener, trigger, subtext, restraint, timing and intended ending to the event sheet. Mark silence and interruptions explicitly.
-2. Choose a directed take, a character-specific edit or a shared background bank. Preserve the voice across languages. Direct the emotional change in English, keeping dialogue text out of the rendered vocal. Try an edit first when only timing is wrong. Use the approved source for a new performance when acting must change. Observed in one case: forceful speech needed an already projected source take and a physical description of the effort. See [spell sound](../animate-sprites/references/spell-sequences.md#sound).
+2. Choose a directed take, a character-specific edit or a shared background bank. Preserve the voice across languages. Direct the emotional change in English, keeping dialogue text out of the rendered vocal. Try an edit first when only timing is wrong. Use the approved source for a new performance when acting must change.
 3. Compare against the established voice and a contrasting intention. In a serious scene, test the restrained reading against silence in context. Reject unintended comedy even if the speaker is recognizable. Record the author's decision for this use only.
+
+## Match the delivery
+
+Classify the intended delivery before measuring. Check calm and angry speech against their respective cast references. For a shout, judge perceived age, rasp and physical effort together. Speech pitch limits do not apply. In one trial, continuing a quiet prayer produced a calm reading even with urgent wording. Start from a projected take and [describe the effort](../animate-sprites/references/spell-sequences.md#sound).
 
 ## Direct Voice Barks
 
@@ -31,7 +35,9 @@ Vary syllable counts, cadence and delivery across the bank. Time the cues agains
 
 Before review, confirm the established voice by listening, check for repeated utterances in one balloon, match room and tone across the cast, and screen for metallic tone and unintended words. Inspect isolated instrumental extensions for stray voices before hearing them in the mix.
 
-## Spot and mix ambience and foley
+## Spot and mix effects and ambience
+
+Use [strikes and impacts](references/strikes.md) for weapon swings, contact layers and random variants.
 
 Match script and motion cues to frames extracted at the source rate. Mark the visible contact frame, pan and layer on the event sheet. Keep dialogue interface sounds out of cinematic playback unless the brief calls for them.
 
@@ -41,7 +47,9 @@ Screen the isolated bed and listen for intrusive speech, music or environmental 
 
 ## Compare by ear
 
-With production authorized, preserve originals and the editable bank. Make the smallest excerpt that tests the decision. Prepare two or three anonymous options in shuffled order on the same passage at comparable perceived loudness. Keep the key, methods, metrics and preferred take private until the reviewer responds. Group minor effects by family.
+Check each take against the written criteria before review. Redo failures within authorization or show them separately as failed examples with the reason. Never include them among candidates.
+
+Preserve originals and the editable bank. For voice or effect review, send audio only before assembling video. Include one file that plays the options in sequence with short pauses. Prepare two or three anonymous options in shuffled order on the same passage at comparable perceived loudness. Keep the key, methods, metrics and preferred take private until the reviewer responds. Group minor effects by family.
 
 Ask the reviewer what they felt, what distracted them and what to keep. Record the answer before revealing the key. Compare voices alone, across lines without portraits and in the mix. Reject audible generation artifacts or identity drift. Measurements support listening.
 
