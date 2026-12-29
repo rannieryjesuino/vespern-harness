@@ -25,6 +25,8 @@ Every key pose of every animation defines the face of whoever acts and whoever r
 
 For a new action or changed pose, research the gesture, show only static key poses and stop for the author's explicit approval before producing the full sheet. For interchangeable equipment, obtain this decision before generating the full guide. Guide approval is still required before extraction.
 
+**Three stops for an approved character.** For a new action or spell by a character whose model the author already approved, stop for explicit approval at (1) direction, meaning the idea, static key poses and intended sound; (2) sounds, sent as audio only; and (3) the final video with sound. Make the decisions in between, including effect stills and integration on a branch, and report them at the next stop. Merge to `main` only after the third approval. New characters, 3D models and sprite guides keep all their existing stops.
+
 Use the project’s final frame dimensions and export standard. Keep the original at its native resolution. The preview may use a different scale. Check expression and overlaps at both ends of the motion.
 
 Specify the view, grid, reading order, pose in each cell and points that must stay fixed. Separate preparation, contact, extension and recovery where appropriate. Leave room for weapons and effects. For a solid background, choose a color absent from both the character and the magic.

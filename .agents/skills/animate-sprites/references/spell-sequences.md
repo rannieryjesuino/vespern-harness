@@ -54,15 +54,15 @@ Dim the surroundings, keep only participants in full color and let the effect li
 
 ## Approval order
 
-**Stop for explicit author approval after each stage.** Lock approved work. If motion reveals a defect, show the frames and explain the impact. Ask before changing the approved design.
+**For a character with an approved model, stop at the [three approvals](../SKILL.md#design-the-action).** Stages 1 and 2 plus the intended sound form the direction stop. The sounds in stage 3 are the second stop. The combined proof, integrated on a branch, is the third. For a new character, stop for explicit author approval after each stage. Lock approved work. If motion reveals a defect, show the frames and explain the impact. Ask before changing the approved design.
 
 1. **Script and timing.** Decide which actions qualify, the duration and what the player should notice at each beat. Step through references frame by frame. Use the source frame rate to time preparation, release, travel, impact and recovery. Measure overlaps and gaps. Separate those observations from the proposed timing.
 2. **Key poses.** Follow the [action brief, blocking and expression rules](../SKILL.md#design-the-action). Show the caster's gesture and the recipients' reactions without effects.
-3. **Body, mouth and sound.** Animate continuously between approved poses. Measure hand, prop and head displacement frame by frame and inspect sudden jumps. In parallel, follow [game audio](../../game-audio/SKILL.md#scope-one-decision) for authorized sound sketches. Match pixel art mouth shapes to each take of invented syllables or humming. Never use real words. Obtain approval of both motion and sound.
+3. **Body, mouth and sound.** Animate continuously between approved poses. Measure hand, prop and head displacement frame by frame and inspect sudden jumps. In parallel, follow [game audio](../../game-audio/SKILL.md#scope-one-decision) for authorized sound sketches. Match pixel art mouth shapes to each take of invented syllables or humming. Never use real words. Obtain approval of the sounds and check the motion against the approved poses.
 4. **Effect stills.** Show origin, path and peak in the actual game scene with the approved poses. Include the tactical view and enlarged reaction. Fix silhouettes, lighting and overlaps while changes are cheap, before animating the effect.
 5. **Combined proof.** Animate the approved shapes and play all layers together outside combat. Align the sound attack with the gesture and its brightest accent with the visual peak and result number. Compare spectra over matching passages of the proof and the author's reference. Report what you measured and leave the listening decision to the author.
 
-**Combat comes last, with separate authorization.** Allow skipping throughout. Test skipping before, at and after impact, repeated input and natural completion. Apply the result exactly once. Cancel pending cues, fade audio and restore the tactical view, lighting and poses.
+**Combat comes last.** Integrate on a branch before the third stop. Merging requires the author's approval. Allow skipping throughout. Test skipping before, at and after impact, repeated input and natural completion. Apply the result exactly once. Cancel pending cues, fade audio and restore the tactical view, lighting and poses.
 
 - Fade units and scenery that obscure the caster, recipients or effect until nearly transparent. Restore their opacity when they clear the view, the sequence ends or the player skips.
 - Pull back only as far as needed to fit caster and target together. Preserve the exact framing at distances that already fit.
