@@ -5,6 +5,8 @@ description: Plan, produce or review game voices, sound effects, ambience and fi
 
 # Game Audio Designer
 
+Keep a capped bank of approved and rejected examples indexed by family, consult only the relevant few and grow it with each decision.
+
 Use [game-composer](../game-composer/SKILL.md) to develop, generate or edit the score. Mix the approved music with voices, effects and ambience here.
 
 Start with the project's sound direction and requested scene revision. Check which combat cues already play and preserve scripted silence. A request for a plan ends with documents and open questions.

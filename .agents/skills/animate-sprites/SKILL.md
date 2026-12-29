@@ -5,6 +5,8 @@ description: Animate with full-body sprite sheets or interchangeable equipment. 
 
 # Animate with sprite sheets
 
+Keep a capped bank of approved and rejected examples indexed by family, consult only the relevant few and grow it with each decision.
+
 Use one full-body pose per cell. The author directs the action and evaluates the result. The agent prepares the sheet, processes poses, assembles the motion and delivers the requested preview.
 
 ## Before generating

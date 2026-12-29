@@ -5,6 +5,8 @@ description: Review concepts, sheets, portraits, sprites, animations, UI and sce
 
 # Visual review
 
+Keep a capped bank of approved and rejected examples indexed by family, consult only the relevant few and grow it with each decision.
+
 Open the result and compare it with the agreed reference revision, art direction and approved identities provided for the task. Inspect the actual image.
 
 For people, check whether the intended origin is recognizable without color and which choices convey it. For creatures, check anatomy and negative space. For places, check local culture and the legibility of any intended environmental effects.
