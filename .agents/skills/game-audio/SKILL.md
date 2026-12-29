@@ -31,6 +31,8 @@ Classify the intended delivery before measuring. Check calm and angry speech aga
 
 ## Direct Voice Barks
 
+Invented speech is sound, not text. Judge its emotion, character and manner of speaking. Swallowed or changed syllables are not defects. An accidental real word is a serious defect. Brief the reviewer with the intention and never present the requested word as a requirement.
+
 Use short, recognizable invented expressions for voice barks. Keep the text readable without audio. Use mumbling for a continuous wordless performance. Build the sound pattern from the character and dramatic context.
 
 Vary syllable counts, cadence and delivery across the bank. Time the cues against the text reveal and leave the reading hold open for music or ambience. Cancel pending cues on skip or completion.
