@@ -1,6 +1,6 @@
 # Vespern Harness
 
-Vespern Harness is a read-only mirror of reusable game production workflows. The workflows are maintained as separate, generic public versions.
+Vespern Harness is a read-only mirror of reusable production workflows developed in the private Vespern Tactics game repository. The workflows are maintained as separate, generic public versions.
 
 ## Use it in your project
 
