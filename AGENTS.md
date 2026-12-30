@@ -10,6 +10,8 @@ Before creating a branch or worktree, fetch `main` from `origin` and use `origin
 
 Mute Godot runs started by agents and use `--headless` when no image is needed. For images, capture the viewport after the frame is drawn. Keep agent windows out of the foreground and preserve the user's focus. See the [Godot guide](.agents/skills/godot-gdscript/SKILL.md#capture).
 
+For input or UI changes, follow the project's gamepad migration plan and run its input and UI regression checks.
+
 For substantial work, report what ran, what you observed, what remains untested and the next decision. Identify the version and associated evidence. For editable Blender and engine scenes, assign one owner per instance.
 
 Use [specialists on demand](docs/agent-roles.md) when independent work or review warrants delegation.
