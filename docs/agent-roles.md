@@ -30,7 +30,7 @@ Use the skills below for the relevant part of the task. Supply your own project 
 ### Technical Art
 
 - **Trigger.** Asset production, rigs, animation, shaders or visual effects.
-- **Relevant skills.** Use [game-art-direction](../.agents/skills/game-art-direction/SKILL.md) and choose the workflow for the task. Use [create-visual-concept](../.agents/skills/create-visual-concept/SKILL.md) for concept work, [animate-sprites](../.agents/skills/animate-sprites/SKILL.md) for sprite animation and [visual-experiment](../.agents/skills/visual-experiment/SKILL.md) for proofs. For 3D work, use [prepare-3d-references](../.agents/skills/prepare-3d-references/SKILL.md), [model-3d-character](../.agents/skills/model-3d-character/SKILL.md), [shade-3d-character](../.agents/skills/shade-3d-character/SKILL.md) or [produce-block-style-3d](../.agents/skills/produce-block-style-3d/SKILL.md) as applicable. Supply the art direction, approved references, editable sources, target engine and export criteria.
+- **Relevant skills.** Use [game-art-direction](../.agents/skills/game-art-direction/SKILL.md) and choose the workflow for the task. Use [create-visual-concept](../.agents/skills/create-visual-concept/SKILL.md) for concept work, [animate-sprites](../.agents/skills/animate-sprites/SKILL.md) for sprite animation and [visual-experiment](../.agents/skills/visual-experiment/SKILL.md) for proofs. Use [model production](../.agents/skills/produce-block-style-3d/SKILL.md) for 3D assets and [animate-3d](../.agents/skills/animate-3d/SKILL.md) for rigs, motion and staged validation. Supply the art direction, approved references, editable sources, target engine and export criteria.
 - **Editing boundaries.** The brief names the allowed files and editable sessions. Assign a single owner to each editable instance.
 - **Expected outputs.** Reproducible source files, comparable images or clips and verification at the intended presentation scale.
 
@@ -51,7 +51,7 @@ Use the skills below for the relevant part of the task. Supply your own project 
 ### QA
 
 - **Trigger.** Independent review of a substantial delivery or investigation of a regression.
-- **Relevant skills.** Use [review-visuals](../.agents/skills/review-visuals/SKILL.md) for visual checks and [review-3d-model](../.agents/skills/review-3d-model/SKILL.md) for meshes and exports. Supply the candidate revision, verification scenarios, acceptance criteria and applicable references.
+- **Relevant skills.** Use [review-visuals](../.agents/skills/review-visuals/SKILL.md) for visual checks and [export review](../.agents/skills/produce-block-style-3d/SKILL.md#review-the-export) for meshes and exports. Supply the candidate revision, verification scenarios, acceptance criteria and applicable references.
 - **Editing boundaries.** Review is read-only by default. Report defects to the lead for triage.
 - **Expected outputs.** Findings by severity with reproducible evidence, observed results and coverage gaps.
 

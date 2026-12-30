@@ -4,10 +4,10 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 $dir = [IO.Directory]::CreateTempSubdirectory('model-review-').FullName
 $tool = Join-Path $PSScriptRoot 'compare-view.ps1'
-$ref = Join-Path $dir 'arte.png'
+$ref = Join-Path $dir 'reference.png'
 $render = Join-Path $dir 'render.png'
-$csv = Join-Path $dir 'marcos.csv'
-$out = Join-Path $dir 'vista'
+$csv = Join-Path $dir 'landmarks.csv'
+$out = Join-Path $dir 'view'
 $ink = [Drawing.Bitmap]::new(4, 4)
 $paper = [Drawing.Bitmap]::new(12, 12)
 $brush = [Drawing.Graphics]::FromImage($paper)
@@ -27,12 +27,12 @@ try {
 'name,ref_x,ref_y,render_x,render_y', 'point,5,7,2,1' | Set-Content -LiteralPath $csv
 $params = @{Reference=$ref; Render=$render; Output=$out; Scale=3; OffsetX=1; OffsetY=-1; Landmarks=$csv}
 & $tool @params
-$result = Get-Content -Raw -LiteralPath (Join-Path $out 'medidas.json') | ConvertFrom-Json
+$result = Get-Content -Raw -LiteralPath (Join-Path $out 'measurements.json') | ConvertFrom-Json
 $point = $result.points[0]
 if (!$result.clipped -or $point.dx -ne 3 -or $point.dy -ne -4 -or $point.distance -ne 5) {
     throw 'The measured displacement differs from the 3, -4, 5 test case.'
 }
-$board = [Drawing.Bitmap]::new((Join-Path $out 'prancha.png'))
+$board = [Drawing.Bitmap]::new((Join-Path $out 'board.png'))
 try {
     # Interpolation softens black. The minimum stays at the projected center.
     $center = $board.GetPixel(20,3).R
@@ -49,7 +49,7 @@ function Assert-Rejected {
     throw 'The comparison tool should have rejected this input.'
 }
 Assert-Rejected # Existing folder
-$params.Output = Join-Path $dir 'invalida'
+$params.Output = Join-Path $dir 'invalid'
 'name,ref_x,ref_y,render_x,render_y', 'point,5,7,4,1' | Set-Content -LiteralPath $csv
 Assert-Rejected # Landmark outside the render
 $params.Remove('Landmarks')
@@ -57,8 +57,8 @@ $params.Remove('Scale')
 Assert-Rejected # Different resolutions without explicit scale
 if (Test-Path -LiteralPath $params.Output) { throw 'Invalid input wrote files.' }
 
-$same = & $tool -Reference $render -Render $render -Output (Join-Path $dir 'mesmo-quadro')
-$overlay = [Drawing.Bitmap]::new((Join-Path $same 'sobreposicao.png'))
+$same = & $tool -Reference $render -Render $render -Output (Join-Path $dir 'same-frame')
+$overlay = [Drawing.Bitmap]::new((Join-Path $same 'overlay.png'))
 try {
     if ($overlay.GetPixel(2,1).R -ne 0 -or $overlay.GetPixel(2,2).R -ne 192) {
         throw 'The 1:1 comparison changed the stroke pixels.'

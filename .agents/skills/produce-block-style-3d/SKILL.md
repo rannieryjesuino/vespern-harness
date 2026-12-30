@@ -1,35 +1,34 @@
 ---
 name: produce-block-style-3d
-description: Produce rigid block-style characters with pixel art textures, controlled outlines and real-time effects.
+description: Prepare views, model, shade and review block-style characters in Blender and Godot. Check equipment contacts, camera calibration and static exports before rigging.
 ---
 
 # Produce block-style 3D characters
 
-Bring the approved style reference, character identity, target renderer, tactical camera, pixel scale and equipment list. To reproduce an approved asset, use its existing source scene and export settings. For an adaptation or new asset, work on a copy and obtain the approvals below. Work on one part and one proposal at a time.
+For an exact reproduction, follow the approved source and export settings and preserve the approved result. Use that work for visual comparison only. For rigging, motion or a cutscene, use [animate-3d](../animate-3d/SKILL.md). Do not copy the original runtime hierarchy.
 
 ## Mandatory approvals
 
-For spells, start with the [spell sequence workflow](../animate-sprites/references/spell-sequences.md) before planning poses.
+Work on one proposal and one part at a time. Resume at the first unapproved stage for **this version**. Stop after each stage for explicit author approval, including in delegated work and `/goal`. Only the author can waive a named stage or stop. Never start blocked work in parallel. Save the version, exact prompt, ordered inputs, discrepancies, decision and next step. Keep unapproved proposals outside Git.
 
-1. **Concept and guard.** Following [visual concept creation](../create-visual-concept/SKILL.md), present one full-body three-quarter image showing the intended initial guard, silhouette and equipment contacts. Get explicit approval of identity and guard before producing views.
-2. **Views and equipment.** In [reference preparation](../prepare-3d-references/SKILL.md#body-and-equipment), produce six empty-handed body views and isolated front and back views of each principal item. Keep the concept as the identity reference. Present all views, discrepancies and a proposed source per region. Get explicit approval of the set before building geometry.
-3. **Static model.** Build one part at a time with internal review. Show the complete assembly with finish, source comparison, reserved oblique angle and final viewing scale. Get explicit approval before animation or integration.
-4. **Key poses.** For a new move or revised pose, research the gesture and show static keys. Check preparation, weight transfer, object contacts and recovery. Apply the [facial expression rule](../animate-sprites/SKILL.md#design-the-action) when preparing the key poses. Get explicit approval before animating or using the poses as the basis for other actions.
-5. **Animation and integration.** With the poses approved and integration in scope, validate a short clip in the target renderer, then expand within the approved task.
+1. **Concept and guard.** Consult [art direction](../game-art-direction/SKILL.md), the origin guide and approved identity. Record two distinguishing cues beyond color. Use [visual concept creation](../create-visual-concept/SKILL.md) and ImageGen for one static full-body three-quarter image in the initial combat guard. Show readiness, equipment sides and contact points. Get approval of both identity and guard before views. A changed guard also needs a 2D still before moving the rig.
+2. **Body and equipment.** Follow [reference preparation](#body-and-equipment). Show six empty-handed T-pose views plus isolated front and back images of every main item. Check fit, clearances and proportions. Present discrepancies with the entire set. Wait for approval before building any part. Approval of views, external generation and sculpting are distinct decisions.
+3. **Static model.** Compare the finished assembly with the art, reserved rear oblique view and tactical views. Show equipment contacts and materials. Wait for approval before animation or game integration. Model approval never approves a new action. Follow the [motion stops](../animate-3d/SKILL.md#verify-and-stop) for poses and clips.
 
-Only the author can waive a stop, for the stated scope. Save the version shown, ordered references, exact prompt and approvals. Distinguish an approval from permission to work on the next stage.
+## Body and equipment
 
-## Model and paint
+Use the approved concept as the master. Generate front and back first, arms extended at shoulder height, palms down and feet planted. Use those views with the concept for both profiles, rear three-quarter and high angle. Preserve asymmetries and anatomical sides. Rotate each item 180° to show fastenings on its reverse. Align by head and soles. Choose the clearest source for each region and flag inferred depth. Reserve the rear oblique angle for review.
 
-1. Align the body references by landmarks. Select the authority for silhouette, frontal width, depth and clothing layers. Use one reserved oblique view for evaluation. Mark inferred regions.
-2. Block rigid shapes with readable thickness, contact and negative space. Sculpt or model the equipment before closing the grip. Reserve painted details for cases that do not affect silhouette or contact. Compare before adding detail.
-3. Unwrap onto a padded atlas at the intended texel density. Use nearest filtering where the renderer supports it. Group shadows and highlights in readable pixel clusters. Compare unpainted geometry before correcting the atlas or shader.
-4. Plan the pivot hierarchy from body support to limb, hand, cuff and item. List which surfaces must meet and which require clearance. Inspect the whole chain through the relevant poses and intermediate frames after any pivot or item change.
+For a study, use [calibration and comparison](references/calibration.md) and the [worked example](references/worked-example.md). The reference camera axis in Blender is separate from the exported Godot forward axis. Consult [external generation](references/external-generation.md) before submitting any source or incurring costs.
 
-## Animate and render
+## Build for the shared rig
 
-- Start with one short cycle. Validate foot support, item grip, sleeve overlap, silhouettes and expression throughout the turn. For loops, avoid sampling the endpoint twice. Add secondary movement after the main action reads. Use localized deformation if rigid volumes cannot preserve a necessary fold or contact.
-- In the target engine, calibrate orthographic framing, pixel density and outline width with the closest and farthest approved views. Use distance changes to reveal thickness and jitter. Compare a static pose with orbiting camera and a moving clip with fixed camera before combining both.
-- Audit the renderer's masks, material ramps, part groups, atlas padding and post-processing together. If facial marks are projected separately, restrict painting to the visible face and recheck seams and deformation. For 2D effects anchored in 3D, validate trigger timing, contact point, depth ordering and occlusion against environment and limbs.
+- Open the project style sheet and construction notes. Align references by landmarks. Resolve silhouette, thickness and negative space in plain volumes. Model items before closing grips. Review the entire chain from support through shoulders, cuffs, hands and item.
+- Keep editable blocks in Blender. Follow the [rig and skin contract](../animate-3d/SKILL.md#bind-and-import) for export. Plan separable pieces at construction time. Paint smaller details on padded UV islands with nearest filtering and clustered shadows. Preserve the palette in the renderer.
+- Compare close and field references. Recalibrate height, framing and pixel density per character. Check the orthographic unit projection, four samples per logical pixel, one-pixel outline, depth contacts and face visibility at both tactical distances. Rotate the camera around the static pose. Record occlusion, cost and defects in [model review](#review-the-export).
 
-Use [3D model review](../review-3d-model/SKILL.md) for comparable views and the export check. Record the runnable revision, cost and defects. Keep the accepted baseline if a new version reduces readability.
+- For detailed studies open only the relevant notes on [head and hair](references/head.md), [body and contacts](references/body-contacts.md) or [ink](references/ink-study.md). Keep an editable source. Diagnose silhouette in clay, then compare flat color, lighting, material ramps and outlines one change at a time. Check that surface marks stay attached as the view turns.
+
+## Review the export
+
+Reopen the export and inspect scale, axes, materials and part visibility. Match view, pose, crop, lighting and projection to the reference. Compare front, profile, reserved oblique and tactical size. Inspect hands, sleeve clearance, equipment sides and shadow alignment. For a correction, repeat the weakest view and the previously good views. Report the editable source, mismatches and untested behavior. [Visual review](../review-visuals/SKILL.md) of stills cannot establish motion quality.

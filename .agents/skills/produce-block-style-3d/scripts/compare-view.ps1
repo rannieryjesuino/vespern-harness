@@ -111,9 +111,9 @@ try {
         points = $points
     }
     $dir = (New-Item -ItemType Directory -Path $Output).FullName
-    $board.Save((Join-Path $dir 'prancha.png'), [Drawing.Imaging.ImageFormat]::Png)
-    $overlay.Save((Join-Path $dir 'sobreposicao.png'), [Drawing.Imaging.ImageFormat]::Png)
-    $report | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $dir 'medidas.json') -Encoding utf8
+    $board.Save((Join-Path $dir 'board.png'), [Drawing.Imaging.ImageFormat]::Png)
+    $overlay.Save((Join-Path $dir 'overlay.png'), [Drawing.Imaging.ImageFormat]::Png)
+    $report | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $dir 'measurements.json') -Encoding utf8
     $dir
 } finally {
     foreach ($item in $graphics, $attrs, $board, $overlay, $left, $right, $source, $shot) {

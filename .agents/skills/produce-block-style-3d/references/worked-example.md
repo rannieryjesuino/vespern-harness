@@ -38,7 +38,7 @@ with Path("worked-example.csv").open(newline="", encoding="utf-8") as handle:
 Run the published script against those files. Replace the first path below with the actual path to the mirror's calibration script if you are working in a separate folder.
 
 ```sh
-blender --background --offline-mode --factory-startup --disable-autoexec --python-exit-code 1 --python .agents/skills/prepare-3d-references/scripts/calibrate.py -- worked-example.csv plates registration.blend
+blender --background --offline-mode --factory-startup --disable-autoexec --python-exit-code 1 --python .agents/skills/produce-block-style-3d/scripts/calibrate.py -- worked-example.csv plates registration.blend
 ```
 
 Open the new Blender file and select each scene camera in turn. Enter camera view with overlays enabled. Confirm the white top and base marks line up on the same study axis. Check that every background is packed and that the scene contains only cameras. The script tests registration numerically. It cannot tell whether landmarks on production art are anatomically equivalent.
