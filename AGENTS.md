@@ -26,7 +26,7 @@ Verify permission for third-party material and preserve applicable notices. Keep
 | Research precedents | [research-precedents](.agents/skills/research-precedents/SKILL.md) |
 | Choose portrait expressions for dialogue | [choose-dialogue-portraits](.agents/skills/choose-dialogue-portraits/SKILL.md) |
 | Animate with sprite sheets | [animate-sprites](.agents/skills/animate-sprites/SKILL.md) |
-| Plan and review game audio | [game-audio](.agents/skills/game-audio/SKILL.md) |
+| Plan, produce or review game audio, including edits to approved effects | [game-audio](.agents/skills/game-audio/SKILL.md) |
 | Develop original game music | [game-composer](.agents/skills/game-composer/SKILL.md) |
 | Make, localize, join or verify vertical character videos | [make-vertical-video](.agents/skills/make-vertical-video/SKILL.md) |
 | Run a visual proof | [visual-experiment](.agents/skills/visual-experiment/SKILL.md) |

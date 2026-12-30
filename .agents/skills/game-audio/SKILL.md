@@ -57,6 +57,12 @@ Preserve originals and the editable bank. For voice or effect review, send audio
 
 Ask the reviewer what they felt, what distracted them and what to keep. Record the answer before revealing the key. Compare voices alone, across lines without portraits and in the mix. Reject audible generation artifacts or identity drift. Measurements support listening.
 
+## Revise approved effects
+
+Deliver approved strikes, impacts and footsteps with separate recorded layers and a mix recipe that lists each layer, file, onset in milliseconds, gain in dB and any simple effects. Keep private original sources outside Git. Start revisions from that recipe. If the existing layers cannot produce the requested change, say which layer is missing and why, then record only that layer. Follow the [separate-recording rule for random variants](references/strikes.md#build-and-check-the-hit).
+
+Play the approved mix and the revisions in sequence at matched loudness. The owner decides by listening. This recipe workflow covers effects only. Voices and music follow their own workflows.
+
 ## Verify and hand off
 
 - **Measure** decoding, duration, sync, peaks, clipping and loudness. Inspect edits, loop points and transition boundaries. Record tools, units and the exact version measured.
